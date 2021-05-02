@@ -20,5 +20,6 @@ La función genera una salida de una instancia de pd.DataFrame ([Pandas DataFram
 ## Código Fuente
 Código fuente disponible en Google Colab [read_mdf_tracks_v1](https://colab.research.google.com/drive/1r04QrgdvZWZy_8GfMxBYZjTmN4sbC4_C#scrollTo=-KSxWsXV5cTN)
 
-## Relacionados
-* [mdftracks](https://github.com/burgerga/mdftracks)
+## Información Relacionada
+* [MTrackJ: An ImageJ Plugin for Motion Tracking and Analysis](https://imagescience.org/meijering/software/mtrackj/)
+* [MTrackJ Data File Format](https://imagescience.org/meijering/software/mtrackj/format/)
