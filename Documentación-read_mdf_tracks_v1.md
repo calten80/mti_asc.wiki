@@ -2,12 +2,18 @@
 Función que recibe un ángulo y un archivo MDF 
 
 ## Dependencias
-Librería pandas (Python).
+Librería **pandas **(Python).
+
 `import pandas as pd`
 
 ## Entradas
+La función recibe 2 parámetros
+1. parámetro llamado _angle_ de tipo **int**
+2. parámetro llamado _filename_ de tipo **str**
 
 ## Salida
+La función genera una salida de tipo pd.DataFrame (Pandas DataFrame).
+Para más información puede consultar la [documentación de Pandas DataFrame](https://pandas.pydata.org/docs/reference/frame.html)
 
 ## Ejemplo
 
