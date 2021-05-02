@@ -15,7 +15,7 @@ La función recibe 2 parámetros
 La función genera una salida de una instancia de pd.DataFrame ([Pandas DataFrame](https://pandas.pydata.org/docs/reference/frame.html)).
 
 ## Ejemplo de uso
-`df_tracks = read_mdf_tracks_v1(45, "example.mdf")`
+`df_tracks = read_mdf_tracks_v1(45, "data.mdf")`
 
 ## Código Fuente
 Código fuente disponible en Google Colab [read_mdf_tracks_v1](https://colab.research.google.com/drive/1r04QrgdvZWZy_8GfMxBYZjTmN4sbC4_C#scrollTo=-KSxWsXV5cTN)
