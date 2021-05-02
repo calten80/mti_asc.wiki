@@ -1,5 +1,5 @@
 # read_mdf_tracks_v1
-Función que recibe un ángulo y un archivo MDF, los datos recibidos son retornados en un Pandas DataFrame. Por cada Point se genera un registro en el DataFrame, incluyendo una columna que indica el correspondiente número de track y el ángulo entregado a la función.
+Función que recibe un ángulo y un archivo MTrackJ MDF, los datos recibidos son retornados en un Pandas DataFrame. Por cada Point se genera un registro en el DataFrame, incluyendo una columna que indica el correspondiente número de track y el ángulo entregado a la función.
 
 ## Dependencias
 Librería [pandas](https://pandas.pydata.org/) (Python).
@@ -19,3 +19,6 @@ La función genera una salida de una instancia de pd.DataFrame ([Pandas DataFram
 
 ## Código Fuente
 Código fuente disponible en Google Colab [read_mdf_tracks_v1](https://colab.research.google.com/drive/1r04QrgdvZWZy_8GfMxBYZjTmN4sbC4_C#scrollTo=-KSxWsXV5cTN)
+
+## Relacionados
+* [mdftracks](https://github.com/burgerga/mdftracks)
