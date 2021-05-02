@@ -7,7 +7,7 @@ Librería [pandas](https://pandas.pydata.org/) (Python).
 `import pandas as pd`
 
 ## Entradas
-La función recibe 2 parámetros
+La función recibe 2 parámetros:
 1. parámetro llamado _angle_ de tipo **int**
 2. parámetro llamado _filename_ de tipo **str**
 
