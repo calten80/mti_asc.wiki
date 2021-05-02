@@ -8,8 +8,8 @@ Librería [pandas](https://pandas.pydata.org/) (Python).
 
 ## Entradas
 La función recibe 2 parámetros:
-1. parámetro llamado _angle_ de tipo **int**
-2. parámetro llamado _filename_ de tipo **str**
+1. parámetro llamado _angle_ de tipo **int**. Ángulo que será incluido en la último columna del DataFrame.
+2. parámetro llamado _filename_ de tipo **str**. Corresponde a ruta a archivo MDF
 
 ## Salida
 La función genera una salida de una instancia de pd.DataFrame ([Pandas DataFrame](https://pandas.pydata.org/docs/reference/frame.html)).
