@@ -1,5 +1,5 @@
 # read_mdf_tracks_v1
-Función que recibe un ángulo y un archivo MDF 
+Función que recibe un ángulo y un archivo MDF y formatea los datos en un Pandas DataFrame. Por cada Point se genera un registro en el DataFrame, incluyendo una columna que indica el correspondiente número de track y el ángulo indicado a la función.
 
 ## Dependencias
 Librería [pandas](https://pandas.pydata.org/) (Python).
